@@ -1,0 +1,14 @@
+[Unit]
+Description=KXRAIN forward collector (L25-autumn)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/rain
+ExecStart=/usr/bin/python3 -u collector.py
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target

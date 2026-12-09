@@ -1,0 +1,3 @@
+# Store every file byte for byte: no line-ending conversion.
+# The pre-registered files are SHA-256 frozen, so any change would break the hashes.
+* -text
